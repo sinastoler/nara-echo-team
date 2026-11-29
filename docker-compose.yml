@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      # src/ を編集するとブラウザ再読み込みだけで反映される
+      - ./src:/usr/share/nginx/html:ro
